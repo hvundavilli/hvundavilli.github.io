@@ -366,7 +366,7 @@ window.SITE = {
         role: "Undergraduate researcher · Spring 2026",
         education: "B.S. Marine Science, Coastal Carolina University (current)",
         topic: "Addressing the chronic silting issue in the Belle-Isle Marina",
-        after: "Geosystems Lab under Dr. Hanebuth" 
+        after: "M.S., Coastal Carolina Universty" 
       },
       {
         photo: "images/team/isabella-hicks.jpeg",
