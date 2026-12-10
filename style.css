@@ -372,24 +372,50 @@ section > p.intro-text { max-width: 74ch; margin: 0 auto; text-align: center; }
 .contact-list .v { display: block; margin-top: 2px; }
 
 /* ============ LAB LIFE gallery ============ */
-.gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px 18px; margin-top: 10px; }
-.shot-card { margin: 0; }
+section:has(.gallery) {
+  width: calc(100vw - 48px);
+  max-width: 1400px;
+  margin-left: 50%;
+  transform: translateX(-50%);
+}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 32px 24px;
+  margin-top: 24px;
+}
+.shot-card {
+  margin: 0;
+  min-width: 0;
+}
 .shot-card .shot-ph {
   aspect-ratio: 4 / 3;
   background: linear-gradient(160deg, var(--shoal) 0%, #CFE2E8 100%);
   border: 1px solid var(--hairline);
-  display: flex; align-items: center; justify-content: center;
-  font-family: var(--font-mono); font-size: var(--fs-caption);
-  color: var(--slate); text-align: center; padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: var(--fs-caption);
+  color: var(--slate);
+  text-align: center;
+  padding: 8px;
 }
 .shot-card img {
-  width: 100%; aspect-ratio: 4/3; object-fit: cover;
-  display: block; border: 1px solid var(--hairline);
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+  border: 1px solid var(--hairline);
   transition: transform 0.3s ease;
 }
 .shot-card:hover img { transform: scale(1.02); }
-.shot-card figcaption { color: var(--slate); margin-top: 8px; line-height: 1.5; text-align: center; }
-
+.shot-card figcaption {
+  color: var(--slate);
+  margin-top: 10px;
+  line-height: 1.55;
+  text-align: center;
+}
 /* ============ Footer ============ */
 footer { border-top: 1px solid var(--hairline); background: var(--shoal); margin-top: 40px; }
 footer .footer-inner {
