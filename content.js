@@ -27,18 +27,19 @@ window.SITE = {
     // THE MENU. Order here = order on the site. The menu is built from
     // this list, so adding a tab later = one line here + a copy of any
     // .html file with data-page changed to match.
-    nav: [
+   
+     
+     nav: [
       { page: "home",          label: "Home",          href: "index.html" },
       { page: "research",      label: "Research",      href: "research.html" },
-      { page: "collaborators", label: "Collaborators", href: "collaborators.html" },
-      { page: "team",          label: "Team",          href: "team.html" },
-      { page: "publications",  label: "Publications",  href: "publications.html" },
-      { page: "outreach",      label: "News",      href: "outreach.html" },
       { page: "life",          label: "Lab Life",      href: "life.html" },
+      { page: "team",          label: "Team",  href: "team.html" },
+      { page: "collaborators", label: "Collaborations", href: "collaborators.html" },
+      { page: "publications",  label: "Publications",  href: "publications.html" },
+      { page: "outreach",      label: "News",          href: "outreach.html" },
       { page: "join",          label: "Join Us",       href: "join.html" }
     ]
-  },
-
+           
   /* ---------------- HOME PAGE ---------------------------------------
      Just the welcome and the word cloud.
      The acronym below is rendered as: Transport, Inundation, and
