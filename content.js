@@ -517,7 +517,7 @@ window.SITE = {
       { src: "images/join/mangroves.jpg", caption: "Vundavilli in the middle of a Nature-based solution (NbS)<br>(Firth of Thames, New Zealand)" },
       { src: "images/join/water_level_sensor.png", caption: "Installation of water level sensor as part of Colby College collaborative<br>(Allen Island, Maine)" },
       { src: "images/join/groundwater_well.png", caption: "Groundwater well deployment<br>(Waties Island, SC)" },
-      { src: "images/join/coastal_supervisors.png", caption: "Our fieldwork comes with an audience<br>(Gulf of Mexico, USA)" },
+      { src: "images/join/coastal_supervisors.png", caption: "Our fieldwork often comes with an audience<br>(Gulf of Mexico, USA)" },
       { src: "images/join/student_vibracoring.png", caption: "MSCI 304L students admiring 1 m long sediment vibracore<br>(Garden City, Myrtle Beach)" },
     ]
   }
