@@ -370,7 +370,7 @@ window.SITE = {
         role: "Undergraduate researcher · Spring 2026",
         education: "B.S. Marine Science, Coastal Carolina University (current)",
         topic: "Addressing the chronic silting issue in the Belle-Isle Marina",
-        after: "M.S., Geosystem Lab (CCU)" 
+        after: "Research at Geosystem Lab (CCU)" 
       },
       {
         photo: "images/team/isabella-hicks.jpeg",
@@ -394,7 +394,7 @@ window.SITE = {
         role: "Undergraduate researcher · Summer 2023, LSU",
         education: "",
         topic: 'USGS CAST program (Co-supervised in <a href="https://matthewhiatt.wixsite.com/coastalhydrolsu">Hiatt Lab</a>)',
-        after: "Ph.D., North Carolina State University (NCSU)"
+        after: "Ph.D. at North Carolina State University (NCSU)"
       }
     ]
   },
@@ -493,7 +493,7 @@ window.SITE = {
       {
         metaTop: "Undergrad",
         metaSub: "Research",
-        text: "Undergraduates in the lab learn Delft3D modeling, MATLAB/Python data analysis, and coastal fieldwork, with chances to present at conferences. Email me to talk about projects and availability."
+        text: "Undergraduates in the lab learn numerical modeling, MATLAB/Python data analysis, and fieldwork, with chances to present at conferences. Email me to talk about projects and availability."
       }
     ],
     contactHeading: "Contact",
