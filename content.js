@@ -39,7 +39,9 @@ window.SITE = {
       { page: "outreach",      label: "News",          href: "outreach.html" },
       { page: "join",          label: "Join Us",       href: "join.html" }
     ]
-           
+  },
+
+        
   /* ---------------- HOME PAGE ---------------------------------------
      Just the welcome and the word cloud.
      The acronym below is rendered as: Transport, Inundation, and
