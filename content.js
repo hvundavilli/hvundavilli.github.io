@@ -509,7 +509,7 @@ window.SITE = {
     title: "Life in the CoastalTIDES Lab",
     intro: "Fieldwork, instruments, students, and the occasional new friend... what our work looks like.",
     photos: [
-      { src: "images/join/Stream_table_2026.png", caption: "Striking a pose and using nature to save our coasts! CoastalTIDES does it all at STEM Day 2026!" },
+      { src: "images/join/Stream_table_2026.jpeg", caption: "Striking a pose and using nature to save our coasts! CoastalTIDES does it all at STEM Day 2026!" },
       { src: "images/join/bird_pic.png", caption: "Sharing the shoreline<br>(Gulf of Mexico)" },
       { src: "images/join/adcp_deployment.png", caption: "ADCP deployment in the Gulf<br>(Gulf of Mexico)" },
       { src: "images/join/friends.jpg", caption: "Making friends during fieldwork<br>(Winyah Bay, SC)<br>(Photo credit: <a href='https://aprilabbott.wordpress.com/' target='_blank' rel='noopener noreferrer'>Dr. April Abbott</a>)" },
