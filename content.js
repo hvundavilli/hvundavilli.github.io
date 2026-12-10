@@ -512,6 +512,7 @@ window.SITE = {
       { src: "images/join/Abby_sediment_core.png", caption: "Abby, standing tall and proud... just like her impressive sediment core<br>(Winyah Bay, SC)" },
       { src: "images/join/Stream_table_2026.jpeg", caption: "A little posing, a whole lot of coastal science, and plenty of Nature-Based Solutions!<br>(CoastalTIDES at STEM Day 2026)" },
       { src: "images/join/bird_pic.png", caption: "Sharing the shoreline<br>(Gulf of Mexico)" },
+      { src: "images/join/Hemanth_talk.JPG", caption: "From decoding data to telling stories behind Nature-based Solutions<br>(CCU, SC)" },
       { src: "images/join/adcp_deployment.png", caption: "Taking science offshore! ADCP deployment in the Gulf of Mexico." },
       { src: "images/join/friends.jpg", caption: "Making friends during fieldwork<br>(Winyah Bay, SC)<br>(Photo credit: <a href='https://aprilabbott.wordpress.com/' target='_blank' rel='noopener noreferrer'>Dr. April Abbott</a>)" },
       { src: "images/join/stream_table_test.png", caption: "Making waves with hands-on science!<br>(GCOSE Stem Day, 2025)" },
