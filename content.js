@@ -509,7 +509,6 @@ window.SITE = {
     title: "Life in the CoastalTIDES Lab",
     intro: "Fieldwork, instruments, students, and the occasional new friend... what our work looks like.",
     photos: [
-      { src: "images/join/Abby_sediment_core.jpeg", caption: "Abby, standing tall and proud... just like her impressive sediment core from Winyah Bay, SC!" },
       { src: "images/join/Stream_table_2026.jpeg", caption: "A little posing, a lot of coastal science, and Nature-Based Solutions!<br>(CoastalTIDES at STEM Day 2026)" },
       { src: "images/join/bird_pic.png", caption: "Sharing the shoreline<br>(Gulf of Mexico)" },
       { src: "images/join/adcp_deployment.png", caption: "Taking science offshore! ADCP deployment in the Gulf of Mexico." },
