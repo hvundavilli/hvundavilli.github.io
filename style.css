@@ -374,9 +374,12 @@ section > p.intro-text { max-width: 74ch; margin: 0 auto; text-align: center; }
 /* ============ LAB LIFE gallery ============ */
 
 .gallery {
+  --gal-w: min(1240px, calc(100vw - var(--sbw) - 48px));
+  width: var(--gal-w);
+  margin-left: calc(50% - var(--gal-w) / 2);
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 20px 22px;
+  gap: 36px 30px;
   margin-top: 20px;
 }
 
