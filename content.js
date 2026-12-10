@@ -91,7 +91,7 @@ window.SITE = {
         { t: "buoyant plumes", w: 4 },
         { t: "coastal engineering", w: 4 },
         { t: "living shorelines", w: 3 },
-        { t: "nature-based solutions", w: 3 },
+        { t: "Nature-based Solutions", w: 3 },
         { t: "breakwaters", w: 2 },
         //{ t: "revetments", w: 2 },
         //{ t: "scour", w: 2 },
@@ -152,7 +152,7 @@ window.SITE = {
         { t: "mixing", w: 2 },
         { t: "turbulence", w: 2 },
         { t: "hydrology", w: 2 },
-        { t: "Nature-based solutions", w: 2 },
+        { t: "Nature-based Solutions", w: 2 },
         { t: "coastal resilience", w: 3 },
         { t: "restoration", w: 2 },
         { t: "wetlands", w: 2 },
@@ -230,14 +230,14 @@ window.SITE = {
         //image: null,   // images/research/winyah-bay.jpg
         //funding: "U.S. Army ERDC · LSU, 2023–2025",
         //title: "Engineering practices for ecosystem design (DEEDS)",
-        //text: "Developed a Collaborative Ecosystem Design tool to inform the U.S. Army on enhancing coastal resiliency through Nature and Nature-based solutions."
+        //text: "Developed a Collaborative Ecosystem Design tool to inform the U.S. Army on enhancing coastal resiliency through Nature and Nature-based Solutions."
       //},
       {
         image: "images/research/Buoyant_river_plumes.png",
         scale: 0.98,
         funding: "Funding agency: American Chemical Society & University of Waikato",
         title: "Buoyant river plumes and mangrove vegetation",
-        text: "Three-dimensional Delft3D modeling to investigate the interaction of buoyant river plumes interact with mangrove forests and consequences for sediment transport, deposition, and erosion in tidal environments"
+        text: "Three-dimensional Delft3D modeling to investigate the interaction of buoyant river plumes with mangrove forests and consequences for sediment transport, deposition, and erosion in tidal environments"
       },
       {
         image: "images/research/Lake_tarawera.png",
@@ -361,7 +361,8 @@ window.SITE = {
         name: "Nicole E. Elder",
         role: "Undergraduate researcher · Spring 2026",
         education: "B.S. Marine Science, Coastal Carolina University (2026)",
-        topic: "Water Quality analysis within Waties Island, SC"
+        topic: "Water Quality analysis within Waties Island, SC",
+        after: "BCCMWS (CCU)" 
       },
       {
         photo: "images/team/isabella-hicks.jpeg",
@@ -369,7 +370,7 @@ window.SITE = {
         role: "Undergraduate researcher · Spring 2026",
         education: "B.S. Marine Science, Coastal Carolina University (current)",
         topic: "Addressing the chronic silting issue in the Belle-Isle Marina",
-        after: "M.S., Coastal Carolina Universty" 
+        after: "M.S., Geosystem Lab (CCU)" 
       },
       {
         photo: "images/team/isabella-hicks.jpeg",
@@ -377,7 +378,7 @@ window.SITE = {
         role: "Undergraduate researcher · Fall 2025",
         education: "B.S. Marine Science, Coastal Carolina University (current)",
         topic: "Coastal delta dynamics",
-        after: ""
+        after: "Current student (CCU)"
       },
       {
         photo: "images/team/frank-bussott.jpeg",
@@ -513,13 +514,13 @@ window.SITE = {
     intro: "Fieldwork, instruments, students, and the occasional new friend... what our work looks like.",
     photos: [
       { src: "images/join/Abby_sediment_core.png", caption: "Abby, standing tall and proud... just like her impressive sediment core<br>(Winyah Bay, SC)" },
-      { src: "images/join/Stream_table_2026.jpeg", caption: "A little posing, a whole lot of coastal science, and plenty of Nature-Based Solutions!<br>(CoastalTIDES at STEM Day 2026)" },
+      { src: "images/join/Stream_table_2026.jpeg", caption: "A little posing, a whole lot of coastal science, and plenty of Nature-based Solutions!<br>(CoastalTIDES at STEM Day 2026)" },
       { src: "images/join/bird_pic.png", caption: "Sharing the shoreline<br>(Gulf of Mexico)" },
       { src: "images/join/Hemanth_talk.JPG", caption: "From decoding data to telling stories behind Nature-based Solutions<br>(CCU, SC)" },
       { src: "images/join/adcp_deployment.png", caption: "Taking science offshore! ADCP deployment in the Gulf of Mexico." },
       { src: "images/join/friends.jpg", caption: "Making friends during fieldwork<br>(Winyah Bay, SC)<br>(Photo credit: <a href='https://aprilabbott.wordpress.com/' target='_blank' rel='noopener noreferrer'>Dr. April Abbott</a>)" },
       { src: "images/join/stream_table_test.png", caption: "Making waves with hands-on science!<br>(GCOSE Stem Day, 2025)" },
-      { src: "images/join/mangroves.jpg", caption: "Vundavilli in the middle of a Nature-based solution (NbS)<br>(Firth of Thames, New Zealand)" },
+      { src: "images/join/mangroves.jpg", caption: "Vundavilli in the middle of a Nature-based Solutions (NbS)<br>(Firth of Thames, New Zealand)" },
       { src: "images/join/water_level_sensor.png", caption: "Teamwork + Coastal Science = CoastalTIDES!<br>(Colby College collaboration | Allen Island, Maine)" },
       { src: "images/join/groundwater_well.png", caption: "Below the surface, beyond the shoreline!<br>(Groundwater monitoring, Waties Island, SC)" },
       { src: "images/join/coastal_supervisors.png", caption: "Our fieldwork often comes with an audience<br>(Gulf of Mexico)" },
