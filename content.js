@@ -455,6 +455,7 @@ window.SITE = {
   outreach: [
    {
       date: "Dec 2026",
+      siren: true,
       title: "New Grant Alert",
       text: "CoastalTIDES Lab awarded the Burroughs & Chapin Center grant to investigate tidal-creek development and sediment delivery to relict rice-field marshes near Winyah Bay, South Carolina."
     },
@@ -468,6 +469,7 @@ window.SITE = {
     {
       // TODO: add the two project titles here
       date: "July 2026",
+      siren: true,
       title: "New Grant(s) Alert",
       text: "CoastalTIDES Lab secured two Horry County Higher Education Commission (HCHEC) grants: (1) Expanding Interdisciplinary Baselines at Waties Island and Smart Reef (PI); and (2) Negatively Buoyant Plastics in Estuarine Environments (Co-PI)."
     },
@@ -478,6 +480,7 @@ window.SITE = {
     },
     {
       date: "December 2025",
+      siren: true,
       title: "New Grant Alert",
       text: "CoastalTIDES Lab awarded funding, with Dr. Vundavilli serving as Co-PI, for an interdisciplinary study of the freshwater-to-saltwater transition in Winyah Bay, South Carolina."
     },
