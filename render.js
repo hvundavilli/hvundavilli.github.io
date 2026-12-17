@@ -370,10 +370,11 @@
 
   /* ================= OUTREACH ================= */
   if (page === 'outreach') {
-    var nw = section('Updates', 'News');
+        var nw = section(null, 'News');
     (S.outreach || []).forEach(function (n) {
       var d = el('div', 'news-item');
-      d.appendChild(el('h3', 'stamp', esc(n.date) + ' <span class="bar">|</span> ' + n.title));
+      var siren = n.siren ? '<svg class="siren" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18v-6a5 5 0 0 1 10 0v6" fill="currentColor" fill-opacity=".15"/><path d="M5 18h14v3H5z" fill="currentColor"/><g class="rays"><path d="M12 2.5v2.5"/><path d="M4.5 5.5l1.8 1.8"/><path d="M19.5 5.5l-1.8 1.8"/><path d="M2.5 11.5h2.3"/><path d="M21.5 11.5h-2.3"/></g></svg>' : '';
+      d.appendChild(el('h3', 'stamp', esc(n.date) + ' <span class="bar">|</span> ' + siren + n.title));
       if (n.text) d.appendChild(el('p', null, n.text));
       nw.appendChild(d);
     });
