@@ -227,7 +227,7 @@
   }
 
   if (page === 'research') {
-    var ov = section('Overview', 'What we study, and how');
+        var ov = section(null, 'What we study, and how');
     ov.appendChild(el('p', 'intro-text', S.research.intro));
     main.appendChild(ov);
 
@@ -351,12 +351,12 @@
 
   /* ================= PUBLICATIONS ================= */
   if (page === 'publications') {
-    var pub = section('Peer-reviewed', 'Select First Author Publications');
+    var pub = section(null, 'Select First Author Publications');
     pub.appendChild(pubItems(S.publications.published));
     main.appendChild(pub);
 
     if (S.publications.inprep && S.publications.inprep.length) {
-      var ip = section('In the pipeline', 'Manuscripts in preparation');
+      var ip = section(null, 'Manuscripts in preparation');
       var note = el('p', null, S.publications.inprepNote || '');
       note.style.cssText = 'color:var(--slate);font-size:0.9rem;';
       ip.appendChild(note);
@@ -384,7 +384,7 @@
   /* ================= JOIN US ================= */
   if (page === 'join') {
     var J = S.join;
-    var jn = section('Join us', 'Work with the CoastalTIDES Lab');
+    var jn = section(null, 'Work with the CoastalTIDES Lab');
     jn.appendChild(el('p', 'intro-text', J.intro));
 
     var two = el('div', 'join-split');
