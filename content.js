@@ -468,7 +468,7 @@ window.SITE = {
     {
       // TODO: add the two project titles here
       date: "July 2026",
-      title: "Horry County Higher Education Commission grants",
+      title: "New Grant(s) Alert",
       text: "CoastalTIDES Lab secured two Horry County Higher Education Commission (HCHEC) grants: (1) Expanding Interdisciplinary Baselines at Waties Island and Smart Reef (PI); and (2) Negatively Buoyant Plastics in Estuarine Environments (Co-PI)."
     },
     {
@@ -489,7 +489,7 @@ window.SITE = {
     {
       date: "July 2025",
       title: "Pritchard Award, Coastal & Estuarine Research Federation (CERF)",
-      text: 'Hemanth Vundavilli received the CERF <a href="https://www.cerf.science/2025-achievement-award-recipients" target="_blank" rel="noopener noreferrer">Pritchard Award</a>, recognizing the best physical oceanography paper published in <em>Estuaries and Coasts</em> between CERF conferences.'
+      text: 'Dr. Vundavilli receives the CERF <a href="https://www.cerf.science/2025-achievement-award-recipients" target="_blank" rel="noopener noreferrer">Pritchard Award</a>, recognizing the best physical oceanography paper published in <em>Estuaries and Coasts</em> between CERF conferences.'
     }
   ],
 
