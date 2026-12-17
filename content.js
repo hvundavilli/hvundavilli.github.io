@@ -453,11 +453,23 @@ window.SITE = {
      Add a new item by copying one { } block.
      ------------------------------------------------------------------ */
   outreach: [
+   {
+      date: "Dec 2026",
+      title: "New Grant Alert",
+      text: "CoastalTIDES Lab awarded the Burroughs & Chapin Center grant to investigate tidal-creek development and sediment delivery to relict rice-field marshes near Winyah Bay, South Carolina."
+    },
+
+   {
+      date: "August 2026",
+      title: "Gupta College of Science and Engineering STEM Day",
+      text: "The CoastalTIDES Lab engaged 400–500 students in the GCOSE Stem Day through hands-on demonstrations exploring sediment transport, coastal change, and Nature-based Solutions."
+    },     
+     
     {
       // TODO: add the two project titles here
       date: "July 2026",
       title: "Horry County Higher Education Commission grants",
-      text: "CoastalTIDES lab receives two HCHEC grants. "
+      text: "CoastalTIDES Lab secured two Horry County Higher Education Commission (HCHEC) grants: (1) Expanding Interdisciplinary Baselines at Waties Island and Smart Reef (PI); and (2) Negatively Buoyant Plastics in Estuarine Environments (Co-PI)."
     },
     {
       date: "March 2026",
@@ -466,12 +478,12 @@ window.SITE = {
     },
     {
       date: "December 2025",
-      title: "Exploratory grant: Winyah Bay freshwater–saltwater transition",
-      text: "Awarded as a Co-PI on the interdisciplinary project studying the fresh-to-salt transition in Winyah Bay, South Carolina."
+      title: "New Grant Alert",
+      text: "CoastalTIDES Lab awarded funding, with Dr. Vundavilli serving as Co-PI, for an interdisciplinary study of the freshwater-to-saltwater transition in Winyah Bay, South Carolina."
     },
     {
       date: "August 2025",
-      title: "Gupta College of Science STEM Day",
+      title: "Gupta College of Science and Engineering STEM Day",
       text: "Demonstrated coastal erosion with a stream table for school students from across Georgetown–Horry County, South Carolina."
     },
     {
