@@ -341,7 +341,18 @@ section > p.intro-text { max-width: 74ch; margin: 0 auto; text-align: center; }
   margin-bottom: 6px;
 }
 .news-item h3.stamp .bar { color: var(--hairline); padding: 0 5px; }
-.news-item p { max-width: 74ch; margin-left: auto; margin-right: auto; font-size: var(--fs-small); }
+.news-item h3.stamp .siren {
+  width: 1.05em;
+  height: 1.05em;
+  color: var(--magenta);
+  vertical-align: -0.12em;
+  margin-right: 6px;
+}
+.news-item h3.stamp .siren .rays { animation: sirenPulse 1.6s ease-in-out infinite; }
+@keyframes sirenPulse { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .news-item h3.stamp .siren .rays { animation: none; }
+}
 
 /* ============ JOIN US ============ */
 .join-split { display: grid; grid-template-columns: 1fr 300px; gap: 36px; align-items: start; margin-top: 22px; }
