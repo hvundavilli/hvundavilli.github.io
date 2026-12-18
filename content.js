@@ -440,21 +440,21 @@ window.SITE = {
       {
         authors: "<strong>Vundavilli, H.</strong>, Mullarney, J.C., MacDonald, I.T. (2024)",
         title: "The coalescence of two mangrove-lined river plumes and consequences for sediment transport and deposition in a coastal environment",
-        venue: "<em>Continental Shelf Research</em>, 105280.",
+        venue: "<em>Continental Shelf Research</em>, 279, 105280.",
         doiURL: "https://doi.org/10.1016/j.csr.2024.105280",
         doiText: "doi:10.1016/j.csr.2024.105280"
       },
       {
         authors: "⋆ <strong>Vundavilli, H.</strong>, Mullarney, J.C., MacDonald, I.T. (2024)",
         title: "The influence of river plume discharge and winds on sediment transport into a coastal mangrove environment",
-        venue: "<em>Estuaries and Coasts</em> 47, 1236–1254.",
+        venue: "<em>Estuaries and Coasts</em>, 47(5), 1236-1254.",
         doiURL: "https://doi.org/10.1007/s12237-024-01367-2",
         doiText: "doi:10.1007/s12237-024-01367-2"
       },
       {
         authors: "<strong>Vundavilli, H.</strong>, Mullarney, J.C., MacDonald, I.T., Bryan, K.R. (2021)",
         title: "The interaction of buoyant coastal river plumes with mangrove vegetation and consequences for sediment deposition and erosion in a tidal environment",
-        venue: "<em>Continental Shelf Research</em> 222, 104417.",
+        venue: "<em>Continental Shelf Research</em>, 222, 104417.",
         doiURL: "https://doi.org/10.1016/j.csr.2021.104417",
         doiText: "doi:10.1016/j.csr.2021.104417"
       }
@@ -479,9 +479,9 @@ window.SITE = {
     },
 
    {
-      date: "August 2026",
+      date: "October 2026",
       title: "Gupta College of Science and Engineering STEM Day",
-      text: "The CoastalTIDES Lab engaged 400–500 students in the GCOSE Stem Day through hands-on demonstrations exploring sediment transport, coastal change, and Nature-based Solutions."
+      text: "The CoastalTIDES Lab engaged 120 students in the GCOSE Stem Day through hands-on demonstrations exploring sediment transport, coastal change, and Nature-based Solutions."
     },     
      
     {
