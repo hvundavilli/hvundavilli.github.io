@@ -85,17 +85,17 @@
     });
     return ul;
   }
-  function pubItems(list, numbered) {
+    function pubItems(list, topNum) {
     var ul = el('ul', 'pub-list');
     list.forEach(function (p, i) {
       var li = el('li');
-      var h = '';
-      if (numbered) h += '<span class="pub-num">(' + (list.length - i) + ')</span> ';
-      h += '<span class="authors">' + p.authors + '</span>' +
-           '<span class="title">' + p.title + '</span>';
-      if (p.venue) h += '<span class="venue-wrap">' + p.venue + '</span> ';
-      if (p.status) h += '<span class="venue-wrap"><em>' + p.status + '</em></span>';
-      if (p.doiURL) h += '<span class="doi"><a href="' + p.doiURL + '">' + p.doiText + '</a></span>';
+      var a = String(p.authors);
+      var h = '<span class="pub-num">(' + (topNum - i) + ')</span>' +
+              '<span class="pub-text">' + a + (/\.$/.test(a) ? ' ' : '. ') + p.title + '. ';
+      if (p.venue) h += p.venue + ' ';
+      if (p.status) h += p.status + '. ';
+      if (p.doiURL) h += '<a href="' + p.doiURL + '">' + p.doiText + '</a>';
+      h += '</span>';
       li.innerHTML = h;
       ul.appendChild(li);
     });
@@ -361,11 +361,11 @@
 
     if (P.underReview && P.underReview.length) {
       pub.appendChild(el('h3', 'pub-sub', 'Under review'));
-      pub.appendChild(pubItems(P.underReview, false));
+      pub.appendChild(pubItems(P.underReview, P.published.length + P.underReview.length));
     }
 
     pub.appendChild(el('h3', 'pub-sub', 'Published'));
-    pub.appendChild(pubItems(P.published, true));
+    pub.appendChild(pubItems(P.published, P.published.length));
     main.appendChild(pub);
 
     var full = el('p', null, 'Full record on <a href="' + S.meta.scholar + '">Google Scholar</a>.');
