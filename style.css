@@ -306,19 +306,15 @@ section > p.intro-text { max-width: 74ch; margin: 0 auto; text-align: center; }
 
 /* ============ PUBLICATIONS ============ */
 .pub-list { list-style: none; }
-.pub-list li { padding: 22px 0; border-bottom: 1px solid var(--hairline); }
-.pub-list li:last-child { border-bottom: none; }
-.pub-list .authors { color: var(--slate); font-size: var(--fs-small); }
-.pub-list .title {
-  font-family: var(--font-display);
-  font-size: var(--fs-h3);
-  font-weight: 500;
-  display: block;
-  margin: 3px 0;
-  line-height: 1.4;
+.pub-list li {
+  display: grid;
+  grid-template-columns: 2.6em 1fr;
+  gap: 6px;
+  padding: 12px 0;
+  line-height: 1.6;
 }
-.pub-list .venue-wrap { font-size: var(--fs-small); }
-.pub-list .doi { font-family: var(--font-mono); font-size: var(--fs-caption); }
+.pub-list .pub-text strong { font-weight: 600; }
+.pub-list a { word-break: break-all; }
 
 .pub-note, .pub-key {
   max-width: 74ch;
@@ -330,11 +326,10 @@ section > p.intro-text { max-width: 74ch; margin: 0 auto; text-align: center; }
 .pub-key { margin-top: 8px; }
 .pub-sub {
   margin-top: 40px;
+  margin-bottom: 6px;
   padding-bottom: 8px;
   border-bottom: 1px solid var(--hairline);
 }
-.pub-list .pub-num { font-family: var(--font-mono); color: var(--magenta); margin-right: 4px; }
-.pub-list .authors strong { color: var(--ink); font-weight: 600; }
 
 
 
