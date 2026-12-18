@@ -401,7 +401,7 @@ window.SITE = {
 
     publications: {
     accessNote: "If you can't access one of these articles, email me at <a href='mailto:vvundavil@coastal.edu'>vvundavil@coastal.edu</a> and I'll send you a copy.",
-    key: "† undergraduate mentee &nbsp;·&nbsp; ‡ graduate mentee &nbsp;·&nbsp; ★ CERF Pritchard Award paper",
+        key: "<sup>†</sup> undergraduate mentee &nbsp;·&nbsp; <sup>‡</sup> graduate mentee &nbsp;·&nbsp; <sup>★</sup> CERF Pritchard Award paper",
 
     underReview: [
       {
@@ -410,12 +410,12 @@ window.SITE = {
         status: "Under review"
       },
       {
-        authors: "<strong>Vundavilli, H.</strong>, Zanders, T.M.†, Hiatt, M.R., Willson, C.S.",
+        authors: "<strong>Vundavilli, H.</strong>, Zanders, T.M.<sup>†</sup>, Hiatt, M.R., Willson, C.S.",
         title: "Floodplain connectivity reshapes sediment pathways to river deltas",
         status: "Under review"
       },
       {
-        authors: "<strong>Vundavilli, H.</strong>, Pietrafesa, L.J., Belcher, A.‡, George, J., Christiansen, C.",
+        authors: "<strong>Vundavilli, H.</strong>, Pietrafesa, L.J., Belcher, A.<sup>‡</sup>, George, J., Christiansen, C.",
         title: "Contrasting controls on water levels and channel transport in a shelf-coupled sound",
         status: "Under review"
       },
@@ -445,7 +445,7 @@ window.SITE = {
         doiText: "doi:10.1016/j.csr.2024.105280"
       },
       {
-        authors: ""★ <strong>Vundavilli, H.</strong>, Mullarney, J.C., MacDonald, I.T. (2024)",
+        authors: "<sup>★</sup><strong>Vundavilli, H.</strong>, Mullarney, J.C., MacDonald, I.T. (2024)",
         title: "The influence of river plume discharge and winds on sediment transport into a coastal mangrove environment",
         venue: "<em>Estuaries and Coasts</em>, 47(5), 1236-1254.",
         doiURL: "https://doi.org/10.1007/s12237-024-01367-2",
