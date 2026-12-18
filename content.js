@@ -401,7 +401,7 @@ window.SITE = {
 
     publications: {
     accessNote: "If you can't access one of these articles, email me at <a href='mailto:vvundavil@coastal.edu'>vvundavil@coastal.edu</a> and I'll send you a copy.",
-    key: "† undergraduate mentee &nbsp;·&nbsp; ‡ graduate mentee &nbsp;·&nbsp; ⋆ CERF Pritchard Award paper",
+    key: "† undergraduate mentee &nbsp;·&nbsp; ‡ graduate mentee &nbsp;·&nbsp; ★ CERF Pritchard Award paper",
 
     underReview: [
       {
@@ -445,7 +445,7 @@ window.SITE = {
         doiText: "doi:10.1016/j.csr.2024.105280"
       },
       {
-        authors: "⋆ <strong>Vundavilli, H.</strong>, Mullarney, J.C., MacDonald, I.T. (2024)",
+        authors: ""★ <strong>Vundavilli, H.</strong>, Mullarney, J.C., MacDonald, I.T. (2024)",
         title: "The influence of river plume discharge and winds on sediment transport into a coastal mangrove environment",
         venue: "<em>Estuaries and Coasts</em>, 47(5), 1236-1254.",
         doiURL: "https://doi.org/10.1007/s12237-024-01367-2",
