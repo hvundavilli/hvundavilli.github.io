@@ -399,48 +399,66 @@ window.SITE = {
     ]
   },
 
-  /* ---------------- PUBLICATIONS ------------------------------------
-     New paper: copy a { } block, paste at the TOP, edit.
-     ------------------------------------------------------------------ */
-  publications: {
+    publications: {
+    accessNote: "If you can't access one of these articles, email me at <a href='mailto:vvundavil@coastal.edu'>vvundavil@coastal.edu</a> and I'll send you a copy.",
+    key: "† undergraduate mentee &nbsp;·&nbsp; ‡ graduate mentee &nbsp;·&nbsp; ⋆ CERF Pritchard Award paper",
+
+    underReview: [
+      {
+        authors: "<strong>Vundavilli, H.</strong>, Hiatt, M.R., Willson, C.S.",
+        title: "Tidal incision reorganizes channel-floodplain exchange along a delta feeder channel",
+        status: "Under review"
+      },
+      {
+        authors: "<strong>Vundavilli, H.</strong>, Zanders, T.M.†, Hiatt, M.R., Willson, C.S.",
+        title: "Floodplain connectivity reshapes sediment pathways to river deltas",
+        status: "Under review"
+      },
+      {
+        authors: "<strong>Vundavilli, H.</strong>, Pietrafesa, L.J., Belcher, A.‡, George, J., Christiansen, C.",
+        title: "Contrasting controls on water levels and channel transport in a shelf-coupled sound",
+        status: "Under review"
+      },
+      {
+        authors: "<strong>Vundavilli, H.</strong>, Prentice, M., Özkundakci, D.",
+        title: "Coriolis forcing modifies circulation in moderately sized deep lakes",
+        status: "Under review"
+      },
+      {
+        authors: "Thomas, J., <strong>Vundavilli, H.</strong>, van Proosdij, D., Ellis, K., George, J., Provan, M.",
+        title: "Sand-engine-driven sediment pathways and morphodynamic evolution at Shippagan, Canada: Implications for coastal Nature-based Solutions",
+        status: "Under review"
+      },
+      {
+        authors: "Islam, M.M., <strong>Vundavilli, H.</strong>, Hiatt, M.R. (2025)",
+        title: "Assessing the impact of vegetation on water transport times in a prograding river delta",
+        status: "Preprint, EarthArXiv"
+      }
+    ],
+
     published: [
       {
-        authors: "Vundavilli, H., Mullarney, J.C., MacDonald, I.T. (2024)",
+        authors: "<strong>Vundavilli, H.</strong>, Mullarney, J.C., MacDonald, I.T. (2024)",
         title: "The coalescence of two mangrove-lined river plumes and consequences for sediment transport and deposition in a coastal environment",
         venue: "<em>Continental Shelf Research</em>, 105280.",
         doiURL: "https://doi.org/10.1016/j.csr.2024.105280",
         doiText: "doi:10.1016/j.csr.2024.105280"
       },
       {
-        authors: "Vundavilli, H., Mullarney, J.C., MacDonald, I.T. (2024)",
+        authors: "⋆ <strong>Vundavilli, H.</strong>, Mullarney, J.C., MacDonald, I.T. (2024)",
         title: "The influence of river plume discharge and winds on sediment transport into a coastal mangrove environment",
         venue: "<em>Estuaries and Coasts</em> 47, 1236–1254.",
         doiURL: "https://doi.org/10.1007/s12237-024-01367-2",
         doiText: "doi:10.1007/s12237-024-01367-2"
       },
       {
-        authors: "Vundavilli, H., Mullarney, J.C., MacDonald, I.T., Bryan, K.R. (2021)",
+        authors: "<strong>Vundavilli, H.</strong>, Mullarney, J.C., MacDonald, I.T., Bryan, K.R. (2021)",
         title: "The interaction of buoyant coastal river plumes with mangrove vegetation and consequences for sediment deposition and erosion in a tidal environment",
         venue: "<em>Continental Shelf Research</em> 222, 104417.",
         doiURL: "https://doi.org/10.1016/j.csr.2021.104417",
         doiText: "doi:10.1016/j.csr.2021.104417"
       }
     ]
-
-    // ---- Manuscripts in preparation: hidden for now. To show them
-    // again, remove the // from the lines below and add a comma after
-    // the closing ] of published above.
-    // ,inprepNote: "† mentored undergraduate co-author",
-    // inprep: [
-    //   { authors: "Vundavilli, H., Zanders, T.†, Hiatt, M., Willson, C.",
-    //     title: "River–floodplain connectivity in the coastal backwater zone influenced by floodplain vegetation configurations" },
-    //   { authors: "Vundavilli, H., Hiatt, M., Willson, C., Zanders, T.†",
-    //     title: "The effects of floodplain vegetation on delta morphodynamics" },
-    //   { authors: "Vundavilli, H., Hiatt, M., Willson, C.",
-    //     title: "Thin-layer sediment addition to an existing salt marsh to combat sea-level rise and improve endangered species habitat: an idealised modeling study" },
-    //   { authors: "Vundavilli, H., Bussott, F.†, Hiatt, M., Willson, C.",
-    //     title: "The effects of sediment grain-size on saltwater intrusion and consequences for sediment transport and deposition in a coastal environment" }
-    // ]
   },
 
   // ================= TEACHING TAB: HIDDEN =========================
