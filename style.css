@@ -317,11 +317,12 @@ section > p.intro-text { max-width: 74ch; margin: 0 auto; text-align: center; }
 .pub-list a { word-break: break-all; }
 
 .pub-note, .pub-key {
-  max-width: 74ch;
+  max-width: 90ch;
   margin: 0 auto;
   text-align: center;
   color: var(--slate);
   font-size: var(--fs-small);
+  text-wrap: balance;
 }
 .pub-key { margin-top: 8px; }
 .pub-sub {
