@@ -85,13 +85,16 @@
     });
     return ul;
   }
-  function pubItems(list) {
+  function pubItems(list, numbered) {
     var ul = el('ul', 'pub-list');
-    list.forEach(function (p) {
+    list.forEach(function (p, i) {
       var li = el('li');
-      var h = '<span class="authors">' + p.authors + '</span>' +
-              '<span class="title">' + p.title + '</span>';
+      var h = '';
+      if (numbered) h += '<span class="pub-num">(' + (list.length - i) + ')</span> ';
+      h += '<span class="authors">' + p.authors + '</span>' +
+           '<span class="title">' + p.title + '</span>';
       if (p.venue) h += '<span class="venue-wrap">' + p.venue + '</span> ';
+      if (p.status) h += '<span class="venue-wrap"><em>' + p.status + '</em></span>';
       if (p.doiURL) h += '<span class="doi"><a href="' + p.doiURL + '">' + p.doiText + '</a></span>';
       li.innerHTML = h;
       ul.appendChild(li);
@@ -351,18 +354,20 @@
 
   /* ================= PUBLICATIONS ================= */
   if (page === 'publications') {
-    var pub = section(null, 'Select First Author Publications');
-    pub.appendChild(pubItems(S.publications.published));
+    var P = S.publications;
+    var pub = section(null, 'Publications');
+    if (P.accessNote) pub.appendChild(el('p', 'pub-note', P.accessNote));
+    if (P.key) pub.appendChild(el('p', 'pub-key', P.key));
+
+    if (P.underReview && P.underReview.length) {
+      pub.appendChild(el('h3', 'pub-sub', 'Under review'));
+      pub.appendChild(pubItems(P.underReview, false));
+    }
+
+    pub.appendChild(el('h3', 'pub-sub', 'Published'));
+    pub.appendChild(pubItems(P.published, true));
     main.appendChild(pub);
 
-    if (S.publications.inprep && S.publications.inprep.length) {
-      var ip = section(null, 'Manuscripts in preparation');
-      var note = el('p', null, S.publications.inprepNote || '');
-      note.style.cssText = 'color:var(--slate);font-size:0.9rem;';
-      ip.appendChild(note);
-      ip.appendChild(pubItems(S.publications.inprep));
-      main.appendChild(ip);
-    }
     var full = el('p', null, 'Full record on <a href="' + S.meta.scholar + '">Google Scholar</a>.');
     full.style.marginTop = '26px';
     main.appendChild(full);
