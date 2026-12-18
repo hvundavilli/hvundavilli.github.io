@@ -325,6 +325,7 @@ section > p.intro-text { max-width: 74ch; margin: 0 auto; text-align: center; }
   text-wrap: balance;
 }
 .pub-key { margin-top: 8px; }
+.pub-list sup, .pub-key sup { font-size: 0.8em; line-height: 0; }
 .pub-sub {
   margin-top: 40px;
   margin-bottom: 6px;
