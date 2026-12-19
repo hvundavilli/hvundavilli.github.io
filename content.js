@@ -420,7 +420,7 @@ window.SITE = {
       },
       {
         authors: "<strong>Vundavilli, H.</strong>, Prentice, M., Özkundakci, D.",
-        title: "Coriolis forcing modifies circulation in moderately sized deep lakes",
+        title: "Earth's rotation reorganises circulation and thermal structure in an intermediate-sized deep lake.",
         status: "Under review"
       },
       {
