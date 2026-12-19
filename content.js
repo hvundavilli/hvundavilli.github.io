@@ -242,7 +242,7 @@ window.SITE = {
       {
         image: "images/research/Lake_tarawera.png",
         funding: "Funding agency: Bay of Plenty Regional Council, New Zealand",
-        title: "Mixing in a shallow temperate lake",
+        title: "Mixing in a deep temperate lake",
         text: "Idealized three-dimensional numerical simulations of Lake Tarawera, New Zealand, were used to investigate basin-scale circulation, mixing, and transport processes, with a focus on the influence of Coriolis forcing on water quality."
       }
     ]
@@ -402,7 +402,7 @@ window.SITE = {
     accessNote: "If you can't access one of these articles, email me at <a href='mailto:vvundavil@coastal.edu'>vvundavil@coastal.edu</a> and I'll send you a copy.",
         key: "<sup>†</sup> undergraduate mentee &nbsp;·&nbsp; <sup>‡</sup> graduate mentee &nbsp;·&nbsp; <sup>★</sup> CERF Pritchard Award paper",
 
-    underReview: [
+        underReview: [
       {
         authors: "<strong>Vundavilli, H.</strong>, Hiatt, M.R., Willson, C.S.",
         title: "Tidal incision reorganizes channel-floodplain exchange along a delta feeder channel",
@@ -414,13 +414,8 @@ window.SITE = {
         status: "Under review"
       },
       {
-        authors: "<strong>Vundavilli, H.</strong>, Pietrafesa, L.J., Belcher, A.<sup>‡</sup>, George, J., Christiansen, C., Gayes, P.T.",
-        title: "Contrasting controls on water levels and channel transport in a shelf-coupled sound",
-        status: "Under review"
-      },
-      {
-        authors: "<strong>Vundavilli, H.</strong>, Prentice, M., Özkundakci, D.",
-        title: "Earth's rotation reorganises circulation and thermal structure in an intermediate-sized deep lake.",
+        authors: "<strong>Vundavilli, H.</strong>, Prentice, M.J., Özkundakci, D.",
+        title: "Earth's rotation reorganises circulation and thermal structure in an intermediate-sized deep lake",
         status: "Under review"
       },
       {
@@ -429,9 +424,16 @@ window.SITE = {
         status: "Under review"
       },
       {
+        authors: "<strong>Vundavilli, H.</strong>, Pietrafesa, L.J., Belcher, A.<sup>‡</sup>, George, J., Christiansen, C., Gayes, P.T.",
+        title: "Contrasting controls on water levels and channel transport in a shelf-coupled sound",
+        status: "Under review"
+      },
+      {
         authors: "Islam, M.M., <strong>Vundavilli, H.</strong>, Hiatt, M.R. (2025)",
         title: "Assessing the impact of vegetation on water transport times in a prograding river delta",
-        status: "Preprint, ESS Open Archive"
+        status: "Preprint, ESS Open Archive",
+        doiURL: "https://doi.org/10.22541/essoar.173724306.60154132/v1",
+        doiText: "doi:10.22541/essoar.173724306.60154132/v1"
       }
     ],
 
