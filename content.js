@@ -210,7 +210,7 @@ window.SITE = {
       
       {
         image: "images/research/test_delta.png",
-        funding: "Funding agency: U.S. Army Corps of Engineers (ERDC)",
+        funding: "Funding agency: U.S. Army Engineer Research and Development Center (ERDC)",
         title: "Floodplain activation and delta building",
         text: "What happens to a growing delta when its river is reconnected or cut off from its floodplain? Using morphodynamic simulations inspired by the Wax Lake Delta, we track sediment delivery from distinct sources (such as floodplain, riverbed,  etc) under river and tidal forcing."
       }
@@ -317,7 +317,7 @@ window.SITE = {
     pi: {
       photo: "images/team/hemanth_vundavilli.jpg",
       name: "Hemanth Vundavilli, Ph.D.",
-      role: "Assistant Professor of Coastal Oceanography and Systems Science",
+      role: "Assistant Professor of Coastal Oceanography and System Science",
       dept: "Department of Marine Science, Coastal Carolina University",
       //education: "Ph.D. Earth Sciences, University of Waikato, New Zealand (2023)<br>B.Tech + M.Tech Naval Architecture and Ocean Engineering, IIT Madras (2016)",
       education: "• Ph.D. Earth Sciences, University of Waikato, New Zealand (2023)<br>• B.Tech + M.Tech Naval Architecture and Ocean Engineering, IIT Madras (2016)",
@@ -358,7 +358,7 @@ window.SITE = {
       {
         photo: "images/team/nicole-elder.jpeg",
         name: "Nicole E. Elder",
-        role: "Undergraduate researcher | Spring 2026",
+        role: "Undergraduate researcher | Spring and Summer 2026",
         education: "B.S. Marine Science, Coastal Carolina University (2026)",
         topic: "Water Quality analysis within Waties Island, SC",
         after: "BCCMWS (CCU)" 
@@ -376,7 +376,7 @@ window.SITE = {
         name: "Isabella Hicks",
         role: "Undergraduate researcher | Fall 2025",
         education: "B.S. Marine Science, Coastal Carolina University (current)",
-        topic: "Coastal delta dynamics",
+        topic: "Coastal delta dynamics and numerical modeling",
         after: "Current student (CCU)"
       },
       {
@@ -414,7 +414,7 @@ window.SITE = {
         status: "Under review"
       },
       {
-        authors: "<strong>Vundavilli, H.</strong>, Pietrafesa, L.J., Belcher, A.<sup>‡</sup>, George, J., Christiansen, C.",
+        authors: "<strong>Vundavilli, H.</strong>, Pietrafesa, L.J., Belcher, A.<sup>‡</sup>, George, J., Christiansen, C., Gayes, P.T.",
         title: "Contrasting controls on water levels and channel transport in a shelf-coupled sound",
         status: "Under review"
       },
@@ -431,7 +431,7 @@ window.SITE = {
       {
         authors: "Islam, M.M., <strong>Vundavilli, H.</strong>, Hiatt, M.R. (2025)",
         title: "Assessing the impact of vegetation on water transport times in a prograding river delta",
-        status: "Preprint, EarthArXiv"
+        status: "Preprint, ESS Open Archive"
       }
     ],
 
@@ -480,7 +480,7 @@ window.SITE = {
    {
       date: "October 2026",
       title: "Gupta College of Science and Engineering STEM Day",
-      text: "The CoastalTIDES Lab engaged 120 students in the GCOSE Stem Day through hands-on demonstrations exploring sediment transport, coastal change, and Nature-based Solutions."
+      text: "The CoastalTIDES Lab engaged 120 students in the GCOSE Stem Day through hands-on demonstrations exploring extreme weather, erosion, and coastal resilience through Nature-based Solutions."
     },     
      
     {
