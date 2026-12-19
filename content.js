@@ -333,21 +333,21 @@ window.SITE = {
       {
         photo: "images/team/abigail_belcher.png",
         name: "Abigail Belcher",
-        role: "Ph.D. student · Summer 2026 - current",
+        role: "Ph.D. student | Summer 2026 - current",
         education: "• B.S. Elmira College, New York (2026)",
         topic: "Living shorelines as nature-based solutions: Performance, Transferability, and Resilience under extreme weather events"
        }, 
       {
         photo: "images/team/jonathon-riley.jpeg",
         name: "Jonathon A. Riley",
-        role: "Undergraduate researcher · Spring 2026 - current",
+        role: "Undergraduate researcher | Spring 2026 - current",
         education: "B.S. Marine Science, Coastal Carolina University (current)",
         topic: "The Influence of External Forcing in a Shallow Carolina Lake System"
       },     
        {
         photo: "images/team/luke-dykema.jpeg",
         name: "Luke Dykema",
-        role: "Undergraduate researcher · Spring 2026 - current",
+        role: "Undergraduate researcher | Spring 2026 - current",
         education: "B.S. Marine Science, Coastal Carolina University (current)",
         topic: "Eco-Hydro-Morphodynamic Interactions within an Estuarine System"
       }
@@ -358,7 +358,7 @@ window.SITE = {
       {
         photo: "images/team/nicole-elder.jpeg",
         name: "Nicole E. Elder",
-        role: "Undergraduate researcher · Spring 2026",
+        role: "Undergraduate researcher | Spring 2026",
         education: "B.S. Marine Science, Coastal Carolina University (2026)",
         topic: "Water Quality analysis within Waties Island, SC",
         after: "BCCMWS (CCU)" 
@@ -366,7 +366,7 @@ window.SITE = {
       {
         photo: "images/team/isabella-hicks.jpeg",
         name: "Cameron A. Marshall",
-        role: "Undergraduate researcher · Spring 2026",
+        role: "Undergraduate researcher | Spring 2026",
         education: "B.S. Marine Science, Coastal Carolina University (current)",
         topic: "Addressing the chronic silting issue in the Belle-Isle Marina",
         after: "Research at Geosystem Lab (CCU)" 
@@ -374,7 +374,7 @@ window.SITE = {
       {
         photo: "images/team/isabella-hicks.jpeg",
         name: "Isabella Hicks",
-        role: "Undergraduate researcher · Fall 2025",
+        role: "Undergraduate researcher | Fall 2025",
         education: "B.S. Marine Science, Coastal Carolina University (current)",
         topic: "Coastal delta dynamics",
         after: "Current student (CCU)"
@@ -382,7 +382,7 @@ window.SITE = {
       {
         photo: "images/team/frank-bussott.jpeg",
         name: "Frank Bussott",
-        role: "Undergraduate researcher · Summer 2024 (LSU)",
+        role: "Undergraduate researcher | Summer 2024 (LSU)",
         education: "",
         topic: 'Gulf Scholars program (Co-supervised in <a href="https://matthewhiatt.wixsite.com/coastalhydrolsu">Hiatt Lab</a>)',
         after: "Associate Professional at Team Royal"
@@ -390,7 +390,7 @@ window.SITE = {
       {
         photo: "images/team/tyria-zanders.jpeg",
         name: "Tyria M. Zanders",
-        role: "Undergraduate researcher · Summer 2023 (LSU)",
+        role: "Undergraduate researcher | Summer 2023 (LSU)",
         education: "",
         topic: 'USGS CAST program (Co-supervised in <a href="https://matthewhiatt.wixsite.com/coastalhydrolsu">Hiatt Lab</a>)',
         after: "Ph.D. at North Carolina State University (NCSU)"
