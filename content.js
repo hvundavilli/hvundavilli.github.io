@@ -499,7 +499,7 @@ window.SITE = {
       date: "June 2026",
       icon: "outreach",
       title: "CCU and Colby College Coastal Field Workshop, Maine",
-      text: "Dr. Vundavilli co-instructed the CCU and Colby College coastal field workshop in Maine, in partnership with NxMAR, delivering lectures on coastal engineering and nature-based management of coastal hazards and co-leading ADCP current-profiling instruction. He also mentored South Carolina and Maine students in comparing drivers of coastal change between the two coasts and in designing field deployments, and gave an invited seminar at Colby College, <em>Nature as a solution? Processes, Connectivity, and Resilience</em>."
+      text: "Dr. Vundavilli co-instructed the CCU–Colby College coastal field workshop in Maine, in partnership with NxMAR, delivering lectures on coastal engineering and nature-based hazard management, co-leading ADCP current-profiling instruction, and presenting an invited seminar, Nature as a Solution? Processes, Connectivity, and Resilience."
     },
     {
       date: "March 2026",
