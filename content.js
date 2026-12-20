@@ -398,11 +398,11 @@ window.SITE = {
     ]
   },
 
-    publications: {
-    accessNote: "If you can't access one of these articles, email me at <a href='mailto:vvundavil@coastal.edu'>vvundavil@coastal.edu</a> and I'll send you a copy.",
-        key: "<sup>†</sup> undergraduate mentee &nbsp;·&nbsp; <sup>‡</sup> graduate mentee &nbsp;·&nbsp; <sup>★</sup> CERF Pritchard Award paper",
+      publications: {
+    accessNote: "If you can't access one of these articles, please email me at <a href='mailto:vvundavil@coastal.edu'>vvundavil@coastal.edu</a> and I'll send you a copy.",
+    key: "<sup>†</sup> undergraduate mentee &nbsp;·&nbsp; <sup>‡</sup> graduate mentee &nbsp;·&nbsp; <sup>★</sup> CERF Pritchard Award paper",
 
-        underReview: [
+    underReview: [
       {
         authors: "<strong>Vundavilli, H.</strong>, Hiatt, M.R., Willson, C.S.",
         title: "Tidal incision reorganizes channel-floodplain exchange along a delta feeder channel",
@@ -414,27 +414,25 @@ window.SITE = {
         status: "Under review"
       },
       {
+        authors: "<strong>Vundavilli, H.</strong>, Pietrafesa, L.J., Belcher, A.<sup>‡</sup>, George, J., Christiansen, C.",
+        title: "Contrasting controls on water levels and channel transport in a shelf-coupled sound",
+        status: "Under review"
+      },
+      {
         authors: "Thomas, J., <strong>Vundavilli, H.</strong>, van Proosdij, D., Ellis, K., George, J., Provan, M.",
         title: "Sand-engine-driven sediment pathways and morphodynamic evolution at Shippagan, Canada: Implications for coastal Nature-based Solutions",
         status: "Under review"
       },
       {
-        authors: "<strong>Vundavilli, H.</strong>, Pietrafesa, L.J., Belcher, A.<sup>‡</sup>, George, J., Christiansen, C., Gayes, P.T.",
-        title: "Contrasting controls on water levels and channel transport in a shelf-coupled sound",
-        status: "Under review"
-      },
-      {
         authors: "Islam, M.M., <strong>Vundavilli, H.</strong>, Hiatt, M.R. (2025)",
         title: "Assessing the impact of vegetation on water transport times in a prograding river delta",
-        status: "Preprint, ESS Open Archive",
-        doiURL: "https://doi.org/10.22541/essoar.173724306.60154132/v1",
-        doiText: "doi:10.22541/essoar.173724306.60154132/v1"
+        status: "Preprint, EarthArXiv"
       }
     ],
 
-   published: [
+    published: [
       {
-        authors: "<strong>Vundavilli, H.</strong>, Prentice, M.J., Özkundakci, D. (in press)",
+        authors: "<strong>Vundavilli, H.</strong>, Prentice, M., Özkundakci, D. (in press)",
         title: "Effects of Earth's rotation on circulation in an idealised model of a deep, intermediate-sized lake (Lake Tarawera, New Zealand)",
         venue: "<em>New Zealand Journal of Marine and Freshwater Research</em>."
       },
@@ -471,53 +469,59 @@ window.SITE = {
      Newest first. Each item shows as:  Date | Title
      Add a new item by copying one { } block.
      ------------------------------------------------------------------ */
-  outreach: [
-   {
+    outreach: [
+    {
+      date: "December 2026",
+      icon: "paper",
+      title: "New Paper Accepted",
+      text: "CoastalTIDES Lab's study on how Earth's rotation shapes circulation in Lake Tarawera, New Zealand, has been accepted in the <em>New Zealand Journal of Marine and Freshwater Research</em>."
+    },
+    {
       date: "Dec 2026",
-      siren: true,
-      title: "New Paper Alert",
-      text: "Our idealised modeling study of how Earth's rotation affects circulation in Lake Tarawera, New Zealand, has been accepted in the New Zealand Journal of Marine and Freshwater Research."
-   },
-     
-     
-   {
-      date: "Dec 2026",
-      siren: true,
+      icon: "grant",
       title: "New Grant Alert",
       text: "CoastalTIDES Lab awarded the Burroughs & Chapin Center grant to investigate tidal-creek development and sediment delivery to relict rice-field marshes near Winyah Bay, South Carolina."
     },
-
-   {
+    {
       date: "October 2026",
+      icon: "outreach",
       title: "Gupta College of Science and Engineering STEM Day",
-      text: "The CoastalTIDES Lab engaged 120 students in the GCOSE Stem Day through hands-on demonstrations exploring extreme weather, erosion, and coastal resilience through Nature-based Solutions."
-    },     
-     
+      text: "The CoastalTIDES Lab engaged 120 students in the GCOSE Stem Day through hands-on demonstrations exploring sediment transport, coastal change, and Nature-based Solutions."
+    },
     {
       // TODO: add the two project titles here
       date: "July 2026",
-      siren: true,
+      icon: "grant",
       title: "New Grant(s) Alert",
       text: "CoastalTIDES Lab secured two Horry County Higher Education Commission (HCHEC) grants: (1) Expanding Interdisciplinary Baselines at Waties Island and Smart Reef (PI); and (2) Negatively Buoyant Plastics in Estuarine Environments (Co-PI)."
     },
     {
+      date: "June 2026",
+      icon: "outreach",
+      title: "CCU and Colby College Coastal Field Workshop, Maine",
+      text: "Dr. Vundavilli co-instructed the CCU and Colby College coastal field workshop in Maine, in partnership with NxMAR, delivering lectures on coastal engineering and nature-based management of coastal hazards and co-leading ADCP current-profiling instruction. He also mentored South Carolina and Maine students in comparing drivers of coastal change between the two coasts and in designing field deployments, and gave an invited seminar at Colby College, <em>Nature as a solution? Processes, Connectivity, and Resilience</em>."
+    },
+    {
       date: "March 2026",
+      icon: "outreach",
       title: "Teal and Tech",
       text: "CoastalTIDES Lab participated in Coastal Carolina University's Teal and Tech recruiting day, engaging 400–500 eighth-grade students in hands-on stream-table experiments exploring sediment transport, river processes, and coastal change."
     },
     {
       date: "December 2025",
-      siren: true,
+      icon: "grant",
       title: "New Grant Alert",
       text: "CoastalTIDES Lab awarded funding, with Dr. Vundavilli serving as Co-PI, for an interdisciplinary study of the freshwater-to-saltwater transition in Winyah Bay, South Carolina."
     },
     {
       date: "August 2025",
+      icon: "outreach",
       title: "Gupta College of Science and Engineering STEM Day",
       text: "Demonstrated coastal erosion with a stream table for school students from across Georgetown–Horry County, South Carolina."
     },
     {
       date: "July 2025",
+      icon: "award",
       title: "Pritchard Award, Coastal & Estuarine Research Federation (CERF)",
       text: 'Dr. Vundavilli receives the CERF <a href="https://www.cerf.science/2025-achievement-award-recipients" target="_blank" rel="noopener noreferrer">Pritchard Award</a>, recognizing the best physical oceanography paper published in <em>Estuaries and Coasts</em> between CERF conferences.'
     }
