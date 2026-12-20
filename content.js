@@ -414,11 +414,6 @@ window.SITE = {
         status: "Under review"
       },
       {
-        authors: "<strong>Vundavilli, H.</strong>, Prentice, M.J., Özkundakci, D.",
-        title: "Earth's rotation reorganises circulation and thermal structure in an intermediate-sized deep lake",
-        status: "Under review"
-      },
-      {
         authors: "Thomas, J., <strong>Vundavilli, H.</strong>, van Proosdij, D., Ellis, K., George, J., Provan, M.",
         title: "Sand-engine-driven sediment pathways and morphodynamic evolution at Shippagan, Canada: Implications for coastal Nature-based Solutions",
         status: "Under review"
@@ -437,7 +432,12 @@ window.SITE = {
       }
     ],
 
-    published: [
+   published: [
+      {
+        authors: "<strong>Vundavilli, H.</strong>, Prentice, M.J., Özkundakci, D. (in press)",
+        title: "Effects of Earth's rotation on circulation in an idealised model of a deep, intermediate-sized lake (Lake Tarawera, New Zealand)",
+        venue: "<em>New Zealand Journal of Marine and Freshwater Research</em>."
+      },
       {
         authors: "<strong>Vundavilli, H.</strong>, Mullarney, J.C., MacDonald, I.T. (2024)",
         title: "The coalescence of two mangrove-lined river plumes and consequences for sediment transport and deposition in a coastal environment",
@@ -472,6 +472,14 @@ window.SITE = {
      Add a new item by copying one { } block.
      ------------------------------------------------------------------ */
   outreach: [
+   {
+      date: "Dec 2026",
+      siren: true,
+      title: "Paper accepted in the New Zealand Journal of Marine and Freshwater Research",
+      text: "Our idealised modeling study of how Earth's rotation affects circulation in Lake Tarawera, New Zealand, has been accepted and is now in production."
+   },
+     
+     
    {
       date: "Dec 2026",
       siren: true,
