@@ -356,17 +356,26 @@ section > p.intro-text { max-width: 74ch; margin: 0 auto; text-align: center; }
   margin-bottom: 6px;
 }
 .news-item h3.stamp .bar { color: var(--hairline); padding: 0 5px; }
-.news-item h3.stamp .siren {
+.news-item h3.stamp .news-icon {
   width: 1.05em;
   height: 1.05em;
   color: var(--magenta);
   vertical-align: -0.12em;
   margin-right: 6px;
 }
-.news-item h3.stamp .siren .rays { animation: sirenPulse 1.6s ease-in-out infinite; }
+.news-item h3.stamp .icon-grant .rays { animation: sirenPulse 1.6s ease-in-out infinite; }
 @keyframes sirenPulse { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+.news-item h3.stamp .icon-paper .ln {
+  stroke-dasharray: 8;
+  stroke-dashoffset: 8;
+  animation: scrollWrite 4s ease-in-out infinite;
+}
+.news-item h3.stamp .icon-paper .l2 { animation-delay: 0.35s; }
+.news-item h3.stamp .icon-paper .l3 { animation-delay: 0.7s; }
+@keyframes scrollWrite { 0% { stroke-dashoffset: 8; } 30%, 80% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 8; } }
 @media (prefers-reduced-motion: reduce) {
-  .news-item h3.stamp .siren .rays { animation: none; }
+  .news-item h3.stamp .icon-grant .rays,
+  .news-item h3.stamp .icon-paper .ln { animation: none; stroke-dashoffset: 0; }
 }
 
 /* ============ JOIN US ============ */
