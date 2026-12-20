@@ -475,8 +475,8 @@ window.SITE = {
    {
       date: "Dec 2026",
       siren: true,
-      title: "Paper accepted in the New Zealand Journal of Marine and Freshwater Research",
-      text: "Our idealised modeling study of how Earth's rotation affects circulation in Lake Tarawera, New Zealand, has been accepted and is now in production."
+      title: "New Paper Alert",
+      text: "Our idealised modeling study of how Earth's rotation affects circulation in Lake Tarawera, New Zealand, has been accepted in the New Zealand Journal of Marine and Freshwater Research."
    },
      
      
