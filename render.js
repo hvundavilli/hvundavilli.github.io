@@ -376,7 +376,7 @@
    /* ================= OUTREACH ================= */
   if (page === 'outreach') {
     function newsSvg(cls, inner) {
-      return '<svg class="news-icon ' + cls + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + inner + '</svg>';
+            return '<svg class="news-icon ' + cls + '" style="width:1.05em;height:1.05em;color:#B32E62;vertical-align:-0.12em;margin-right:6px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + inner + '</svg>';
     }
     var ICONS = {
       grant: newsSvg('icon-grant', '<path d="M7 18v-6a5 5 0 0 1 10 0v6" fill="currentColor" fill-opacity=".15"/><path d="M5 18h14v3H5z" fill="currentColor"/><g class="rays"><path d="M12 2.5v2.5"/><path d="M4.5 5.5l1.8 1.8"/><path d="M19.5 5.5l-1.8 1.8"/><path d="M2.5 11.5h2.3"/><path d="M21.5 11.5h-2.3"/></g>'),
