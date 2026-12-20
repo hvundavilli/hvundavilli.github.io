@@ -373,13 +373,22 @@
     main.appendChild(full);
   }
 
-  /* ================= OUTREACH ================= */
+   /* ================= OUTREACH ================= */
   if (page === 'outreach') {
-        var nw = section(null, 'News');
+    function newsSvg(cls, inner) {
+      return '<svg class="news-icon ' + cls + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + inner + '</svg>';
+    }
+    var ICONS = {
+      grant: newsSvg('icon-grant', '<path d="M7 18v-6a5 5 0 0 1 10 0v6" fill="currentColor" fill-opacity=".15"/><path d="M5 18h14v3H5z" fill="currentColor"/><g class="rays"><path d="M12 2.5v2.5"/><path d="M4.5 5.5l1.8 1.8"/><path d="M19.5 5.5l-1.8 1.8"/><path d="M2.5 11.5h2.3"/><path d="M21.5 11.5h-2.3"/></g>'),
+      paper: newsSvg('icon-paper', '<path d="M6 4h12v16H6z" fill="currentColor" fill-opacity=".12" stroke="none"/><path d="M6 4v16"/><path d="M18 4v16"/><rect x="3.5" y="2.5" width="17" height="3" rx="1.5" fill="currentColor" fill-opacity=".25"/><rect x="3.5" y="18.5" width="17" height="3" rx="1.5" fill="currentColor" fill-opacity=".25"/><path class="ln" d="M8.5 9h7"/><path class="ln l2" d="M8.5 12h7"/><path class="ln l3" d="M8.5 15h5"/>'),
+      award: newsSvg('icon-award', '<circle cx="12" cy="9" r="5.5" fill="currentColor" fill-opacity=".15"/><path d="M8.5 13.5L7 21l5-2.5 5 2.5-1.5-7.5"/>'),
+      outreach: newsSvg('icon-outreach', '<path d="M6 12h12l-1.5 9h-9z" fill="currentColor" fill-opacity=".15"/><path d="M5 12h14"/><path d="M12 12V8"/><path d="M12 8l3-3"/><rect x="14" y="2.5" width="3.5" height="4" rx="1.75" transform="rotate(45 15.75 4.5)" fill="currentColor" fill-opacity=".25"/>')
+    };
+    var nw = section(null, 'News');
     (S.outreach || []).forEach(function (n) {
       var d = el('div', 'news-item');
-      var siren = n.siren ? '<svg class="siren" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18v-6a5 5 0 0 1 10 0v6" fill="currentColor" fill-opacity=".15"/><path d="M5 18h14v3H5z" fill="currentColor"/><g class="rays"><path d="M12 2.5v2.5"/><path d="M4.5 5.5l1.8 1.8"/><path d="M19.5 5.5l-1.8 1.8"/><path d="M2.5 11.5h2.3"/><path d="M21.5 11.5h-2.3"/></g></svg>' : '';
-      d.appendChild(el('h3', 'stamp', esc(n.date) + ' <span class="bar">|</span> ' + siren + n.title));
+      var ic = ICONS[n.icon] || (n.siren ? ICONS.grant : '');
+      d.appendChild(el('h3', 'stamp', esc(n.date) + ' <span class="bar">|</span> ' + ic + n.title));
       if (n.text) d.appendChild(el('p', null, n.text));
       nw.appendChild(d);
     });
