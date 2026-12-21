@@ -477,7 +477,7 @@ window.SITE = {
       text: "CoastalTIDES Lab's study on how Earth's rotation shapes circulation in Lake Tarawera, New Zealand, has been accepted in the <em>New Zealand Journal of Marine and Freshwater Research</em>."
     },
     {
-      date: "Dec 2026",
+      date: "December 2026",
       icon: "grant",
       title: "New Grant Alert",
       text: "CoastalTIDES Lab awarded the Burroughs & Chapin Center grant to investigate tidal-creek development and sediment delivery to relict rice-field marshes near Winyah Bay, South Carolina."
